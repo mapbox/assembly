@@ -207,7 +207,7 @@ legend {
     transition-duration: 0.01ms !important;
   }
 }
-:focus-visible,
+:focus-visible:not(:where([tabindex='-1'])),
 input:focus-visible + :is(.checkbox, .radio, .toggle) {
   outline: var(--focus-outline);
   outline-offset: 2px;
