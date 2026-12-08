@@ -211,7 +211,7 @@ legend{
     transition-duration:0.01ms !important;
   }
 }
-:focus-visible,
+:focus-visible:not(:where([tabindex='-1'])),
 input:focus-visible + :is(.checkbox, .radio, .toggle){
   outline:2px solid #3887BE;
   outline-offset:2px;
@@ -4974,7 +4974,7 @@ legend{
     transition-duration:0.01ms !important;
   }
 }
-:focus-visible,
+:focus-visible:not(:where([tabindex='-1'])),
 input:focus-visible + :is(.checkbox, .radio, .toggle){
   outline:2px solid #0F71FA;
   outline-offset:2px;
