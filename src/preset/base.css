@@ -207,10 +207,15 @@ legend {
     transition-duration: 0.01ms !important;
   }
 }
-:focus-visible:not(:where([tabindex='-1'])),
+:focus-visible,
 input:focus-visible + :is(.checkbox, .radio, .toggle) {
   outline: var(--focus-outline);
   outline-offset: 2px;
+}
+/* Elements with tabindex="-1" can only be focused by code, not with Tab, so
+   they get no focus ring: neither the one above nor the browser's own. */
+:focus-visible:where([tabindex='-1']) {
+  outline: none;
 }
 /* Separate so browsers without :has() keep the rule above */
 .switch-container:has(> input:focus-visible) .switch {
