@@ -227,7 +227,7 @@ For other scripts, look in `package.json`.
 
 ### Releasing
 
-Pull Requests to `main` automatically publish a new version based on the PR's title prefix (`major:`, `minor:` or `patch:`) to the npmjs registry.
+Pull Requests to `main` automatically publish a new version based on the PR's title prefix (`major:`, `minor:` or `patch:`) to the npmjs registry. A PR merged without one of these prefixes releases nothing and leaves the docs site as it is, even when it changes the site or the release workflow.
 
 Each release also adds its assets to the CDN at `https://mapbox.github.io/assembly/v{version}/` and deploys the docs site to https://mapbox.github.io/assembly/, both from the `gh-pages` branch. Earlier versions remain at `https://api.mapbox.com/mapbox-assembly/v{version}/`.
 
