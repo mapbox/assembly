@@ -87,7 +87,7 @@ jobs:
             git worktree add --orphan -b gh-pages "$worktree"
           fi
 
-          rsync -a --delete --exclude=.git --exclude='/v[0-9]*/' _site/ "$worktree/"
+          rsync -a --checksum --delete --exclude=.git --exclude='/v[0-9]*/' _site/ "$worktree/"
           mkdir -p "$worktree/v$VERSION"
           cp dist/assembly* "$worktree/v$VERSION/"
           touch "$worktree/.nojekyll"
